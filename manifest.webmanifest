@@ -1,0 +1,19 @@
+{
+  "name": "여행 도장 찍기",
+  "short_name": "도장 찍기",
+  "lang": "ko",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1b1440",
+  "theme_color": "#1b1440",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
