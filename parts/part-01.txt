@@ -171,7 +171,7 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:10px;fl
   min-height:44px;padding:10px 6px;text-decoration:underline}
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}
 </style>
-</head>
+<style>/* Duo right rail clearance 2026-12-25 */@media (min-width:430px) and (max-width:1180px){main{padding-right:110px!important}.ver{right:100px!important}}</style></head>
 <body>
 <main>
   <span class="ver">v1.6</span>

@@ -1,7 +1,7 @@
 // 여행 도장 찍기 오프라인 캐시 (v1.6 본체는 그대로, 불러오기 파일만 저장)
-const CACHE = 'haru-travel-stamps-v1.6-offline1';
+const CACHE = 'haru-travel-stamps-v1.6-rail1-offline1';
 const PARTS = Array.from({length: 2}, (_, i) =>
-  'parts/part-' + String(i).padStart(2, '0') + '.txt?v=1.6');
+  'parts/part-' + String(i).padStart(2, '0') + '.txt?v=1.6-rail1');
 const ASSETS = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg', ...PARTS];
 
 self.addEventListener('install', (event) => {
